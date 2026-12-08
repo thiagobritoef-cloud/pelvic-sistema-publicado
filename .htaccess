@@ -1,0 +1,9 @@
+# Pelvic Sistema — pasta publicada pelo GitHub (pelvic-sistema-publicado)
+# Nunca servir a pasta .git
+RedirectMatch 404 /\.git
+# O navegador sempre confere se há versão nova da página
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html|htm)$">
+    Header set Cache-Control "no-cache, must-revalidate"
+  </FilesMatch>
+</IfModule>
